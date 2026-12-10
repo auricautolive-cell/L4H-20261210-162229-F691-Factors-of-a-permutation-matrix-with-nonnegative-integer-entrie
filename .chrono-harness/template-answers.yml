@@ -43,7 +43,7 @@ portable_guides: false
 project_guide: ''
 publisher_workflow: Release
 release_plan: {}
-repository: "the-omega-institute/lean4human-prover-template"
+repository: "lean4human/L4H-20261210-162229-F691-Factors-of-a-permutation-matrix-with-nonnegative-integer-entrie"
 required_check: Check
 roadmap_actions_lock: false
 strict_host_adapters: {}

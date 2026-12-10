@@ -1,3 +1,19 @@
+# Factors of a permutation matrix with nonnegative integer entries are permutation matrices
+
+## Original statement
+
+A permutation matrix is a square 0/1 matrix $M$ with $M_{ij}=[i=\sigma(j)]$ for a bijection $\sigma$. Let $n,m\in\mathbb N$ and let $M_1,\dots,M_m$ be $n\times n$ matrices with nonnegative integer entries. If the ordered product $M_m\cdots M_1$ is a permutation matrix, then every $M_j$ is a permutation matrix.
+
+## Source or original work
+
+The cited manuscript, version 2.
+
+## Definitions and assumptions
+
+Entries of every $M_j$ are nonnegative integers. The ordered product $M_m\cdots M_1$ is a permutation matrix.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
