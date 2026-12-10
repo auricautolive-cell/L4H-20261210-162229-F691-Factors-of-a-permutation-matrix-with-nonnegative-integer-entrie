@@ -24,6 +24,30 @@
           "value": "它是经典门六展平判据的核心引擎:复合的完美性迫使每个提升后的局部因子、进而每个局部展平都是置换矩阵,而无需假设门可逆。\n\n证明是对因子个数的归纳,从 $m=1$ 起步。它利用非奇异乘积的因子也非奇异,以及非负矩阵对逐项不等式的单调性,从而由整数性与非负性推出每个因子的每行每列恰有一个非零元素且等于 1。"
         }
       },
+      "review": {
+        "boundary_cases": "$m=0$ makes the conclusion vacuous, and $n=0$ is trivial. The source's induction starts at $m=1$.",
+        "correspondence": {
+          "conclusion": "Each $M_j$ is a permutation matrix.",
+          "correspondence": "Integer matrices with 0 ≤ M j i k are exactly matrices with nonnegative integer entries. (List.ofFn M).reverse.prod is M_{m-1}⋯M_0, which is M_m⋯M_1 with M 0 = M_1, so the product order matches the source. The permutation-matrix predicate ∃σ, M i j = [i = σ j] is the standard notion. Because both hypothesis and conclusion use it, the orientation of σ does not matter. The degenerate cases m = 0 (vacuous) and n = 0 (trivial) are harmless, and the statement is exactly Lemma 2.",
+          "definitions": "A permutation matrix is a square 0/1 matrix with exactly one 1 in each row and each column, i.e. $M_{ij}=[i=\\sigma(j)]$ for a bijection $\\sigma$.",
+          "hypotheses": "Entries of every $M_j$ are nonnegative integers. The ordered product $M_m\\cdots M_1$ is a permutation matrix.",
+          "reviewer": "site-review-H9apVhqoMAfvdKf_E8FhdzDI4Tq8dj9MG23_p3B-d20",
+          "scope": "Original curated target direct-927dba1f447d3f17af84196d / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "A permutation matrix is a square 0/1 matrix $M$ with $M_{ij}=[i=\\sigma(j)]$ for a bijection $\\sigma$. Let $n,m\\in\\mathbb N$ and let $M_1,\\dots,M_m$ be $n\\times n$ matrices with nonnegative integer entries. If the ordered product $M_m\\cdots M_1$ is a permutation matrix, then every $M_j$ is a permutation matrix."
+        },
+        "dependencies": "Elementary: nonsingularity of factors of a nonsingular product, and monotonicity of nonnegative matrices on entrywise inequalities.",
+        "domains": "$n,m\\in\\mathbb N$; $M_1,\\dots,M_m$ are $n\\times n$ integer matrices.",
+        "evidence": {
+          "audit_sha256": "f46e23c2a8a9403e3cffee93dec6079ee908b38ff6b7f8100e62dfb89de27fda",
+          "owner_pull_request": 1,
+          "proposal_sha256": "912831faa06fc4c0269546e2ab5442425268377f9dd80dfb0f54ff4d7923a14f"
+        },
+        "nonvacuity": "Any product of permutation matrices satisfies the hypotheses, for example the lifted local flattenings in Table (cuts) for perfect gates.",
+        "preparer": "site-publication-ea7acd6dc9c550f23ae4f79da2efafc53b0c90b1",
+        "reviewer": "site-review-H9apVhqoMAfvdKf_E8FhdzDI4Tq8dj9MG23_p3B-d20",
+        "source_sha256": "823f35dbbc1907fd2c5fb2c60ab08947b56d7d284490e097404af22fa6be93b3",
+        "target_digest": "261447ab0d920d611a7252027d5d8b28eab7fabfa9d9f1da7352e7742192a07d"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "ea7acd6dc9c550f23ae4f79da2efafc53b0c90b1",
         "sha256": "823f35dbbc1907fd2c5fb2c60ab08947b56d7d284490e097404af22fa6be93b3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "261447ab0d920d611a7252027d5d8b28eab7fabfa9d9f1da7352e7742192a07d"
     }
   }
