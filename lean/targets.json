@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-162229-F691-Factors-of-a-permutation-matrix-with-nonnegative-integer-entrie",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "A permutation matrix is a square 0/1 matrix $M$ with $M_{ij}=[i=\\sigma(j)]$ for a bijection $\\sigma$. Let $n,m\\in\\mathbb N$ and let $M_1,\\dots,M_m$ be $n\\times n$ matrices with nonnegative integer entries. If the ordered product $M_m\\cdots M_1$ is a permutation matrix, then every $M_j$ is a permutation matrix.",
+          "title": "Factors of a permutation matrix with nonnegative integer entries are permutation matrices",
+          "value": "It is the engine behind the six-flattening criterion for classical gates: perfection of the composite forces each lifted local factor, hence each local flattening, to be a permutation matrix, with no invertibility assumption on the gates.\n\nThe proof is an induction on the number of factors, starting at $m=1$. It uses that a factor of a nonsingular product is nonsingular and that nonnegative matrices are monotone with respect to entrywise inequalities, so that integrality and nonnegativity force each factor to have exactly one nonzero entry, equal to 1, in each row and column."
+        },
+        "zh": {
+          "statement": "置换矩阵指满足 $M_{ij}=[i=\\sigma(j)]$(其中 $\\sigma$ 为某个双射)的方阵 0/1 矩阵 $M$。设 $n,m\\in\\mathbb N$,$M_1,\\dots,M_m$ 为元素均为非负整数的 $n\\times n$ 矩阵。若有序乘积 $M_m\\cdots M_1$ 是置换矩阵,则每个 $M_j$ 都是置换矩阵。",
+          "title": "非负整数元素的置换矩阵之因子仍为置换矩阵",
+          "value": "它是经典门六展平判据的核心引擎:复合的完美性迫使每个提升后的局部因子、进而每个局部展平都是置换矩阵,而无需假设门可逆。\n\n证明是对因子个数的归纳,从 $m=1$ 起步。它利用非奇异乘积的因子也非奇异,以及非负矩阵对逐项不等式的单调性,从而由整数性与非负性推出每个因子的每行每列恰有一个非零元素且等于 1。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 89–91",
+        "path": "README.md",
+        "prior_credit": "Lemma and proof by Ma and Zhang in this note.",
+        "revision": "ea7acd6dc9c550f23ae4f79da2efafc53b0c90b1",
+        "sha256": "823f35dbbc1907fd2c5fb2c60ab08947b56d7d284490e097404af22fa6be93b3"
+      },
+      "state": "preparing",
+      "target_digest": "261447ab0d920d611a7252027d5d8b28eab7fabfa9d9f1da7352e7742192a07d"
+    }
+  }
 }
